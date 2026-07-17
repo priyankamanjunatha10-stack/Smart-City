@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bengaluru Smart City Portal | Bengaluru Official Civic Platform</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="loadingScreen" class="loader-overlay">
+    <div class="loader-spinner"></div>
+    <p>Connecting to Bengaluru Smart Grid...</p>
+  </div>
+
+  <div class="notification-banner" id="announcementBanner">
+    <div class="container banner-flex">
+      <span><i class="fas fa-bullhorn"></i> <strong>Notice:</strong> Namma Metro Purple Line operations expanded at midnight. Track live telemetry below.</span>
+      <button class="close-banner-btn" id="closeBanner"><i class="fas fa-times"></i></button>
+    </div>
+  </div>
+
+  <div class="progress-container"><div class="progress-bar" id="scrollProgress"></div></div>
+
+  <nav class="navbar" id="mainNavbar">
+    <div class="container nav-container">
+      <a href="#" class="nav-logo"><i class="fa-solid fa-city"></i><span>Bengaluru</span>Smart City Portal</a>
+      <ul class="nav-menu">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#tourism" class="nav-link">Tourism</a></li>
+        <li><a href="#transport" class="nav-link">Transport</a></li>
+        <li><a href="#events" class="nav-link">Events</a></li>
+        <li><a href="#feedback" class="nav-link">Feedback</a></li>
+        <li><a href="documentation.html" class="nav-link doc-highlight">Documentation</a></li>
+        <li><button class="theme-toggle-btn" id="themeToggle"><i class="fas fa-moon"></i></button></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <div class="hero-wrapper">
+        <span class="hero-tag">Namma Bengaluru Smart City</span>
+        <h1>Building Smarter, Safer & Sustainable Cities</h1>
+        <p>Access utility telemetries, rapid public response nodes, Namma Metro schedules, and green capital guidelines through one integrated framework.</p>
+       
+        <div class="search-container">
+          <input type="text" placeholder="Search services, tourist locations, or news alerts..." id="portalSearch">
+          <button type="button" aria-label="Run Portal Search"><i class="fas fa-search"></i></button>
+        </div>
+        
+        <div class="hero-actions">
+          <a href="#services" class="btn btn-primary">Explore City</a>
+          <a href="#emergency" class="btn btn-danger"><i class="fas fa-phone-alt"></i> Emergency Desk</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="stats-strip glass-card">
+      <div class="stat-box">
+        <i class="fas fa-tree"></i>
+        <span class="stat-number counter-value" data-target="150">0</span>
+        <span class="stat-label">🌳 150+ Parks Managed</span>
+      </div>
+      <div class="stat-box">
+        <i class="fas fa-bus"></i>
+        <span class="stat-number counter-value" data-target="250">0</span>
+        <span class="stat-label">🚌 250 Active Bus Routes</span>
+      </div>
+      <div class="stat-box">
+        <i class="fas fa-hospital"></i>
+        <span class="stat-number counter-value" data-target="50">0</span>
+        <span class="stat-label">🚑 50 Public Hospitals</span>
+      </div>
+      <div class="stat-box">
+        <i class="fas fa-users"></i>
+        <span class="stat-number counter-value" data-target="5">0</span>
+        <span class="stat-label">👨‍👩‍👧‍👦 5 Million Citizens Served</span>
+      </div>
+    </div>
+  </div>
+
+  <section id="about" class="section-padding scroll-animate">
+    <div class="container">
+      <div class="section-header">
+        <h2>About Bengaluru Smart City Portal</h2>
+        <p>A look at the master strategic architecture driving Bengaluru's structural modernization blueprints.</p>
+      </div>
+      <div class="grid-3">
+        <div class="glass-card informational-card">
+          <div class="card-icon-frame"><i class="fas fa-eye"></i></div>
+          <h3>Strategic Vision</h3>
+          <p>Transforming Bengaluru into a globally competitive economic engine while establishing carbon neutrality pathways for regional systems.</p>
+        </div>
+        <div class="glass-card informational-card">
+          <div class="card-icon-frame"><i class="fas fa-bullseye"></i></div>
+          <h3>Core Mission</h3>
+          <p>Deploying automated resource monitoring configurations to dramatically scale transparency index tracking parameters.</p>
+        </div>
+        <div class="glass-card informational-card">
+          <div class="card-icon-frame"><i class="fas fa-network-wired"></i></div>
+          <h3>Smart Initiatives</h3>
+          <p>Integrating municipal IoT networks to construct predictive responses across local distribution frameworks.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section-padding grid-bg scroll-animate">
+    <div class="container">
+      <div class="section-header">
+        <h2>Integrated City Services</h2>
+        <p>Click on any utility node card below to query dynamic operational database data logs.</p>
+      </div>
+      <div class="grid-4 search-target-grid">
+        <!-- Service Card Item Component -->
+        <div class="glass-card service-card-wrapper utility-card" data-search-name="electricity power bescom grid">
+          <div class="service-icon"><i class="fas fa-bolt"></i></div>
+          <h3>BESCOM Electricity</h3>
+          <p>Grid analytics monitoring panels.</p>
+          <div class="drawer-info">Status: Nominal. Current area consumption efficiency reads at 88% overall load.</div>
+        </div>
+        <div class="glass-card service-card-wrapper utility-card" data-search-name="water supply bwssb logistics">
+          <div class="service-icon"><i class="fas fa-droplet"></i></div>
+          <h3>BWSSB Water Supply</h3>
+          <p>Logistics network data tracking channels.</p>
+          <div class="drawer-info">Distribution Active. Local purity safety check confirms 99.4% standard scores.</div>
+        </div>
+        <div class="glass-card service-card-wrapper utility-card" data-search-name="waste management swm recycling clean">
+          <div class="service-icon"><i class="fas fa-trash-can"></i></div>
+          <h3>Waste Management</h3>
+          <p>Collection path optimization monitoring.</p>
+          <div class="drawer-info">SWM deployment tracking operational metrics clean across city lines.</div>
+        </div>
+        <div class="glass-card service-card-wrapper utility-card" data-search-name="public transport bmtc metro corridor travel">
+          <div class="service-icon"><i class="fas fa-train-subway"></i></div>
+          <h3>Public Transport</h3>
+          <p>Intermodal connectivity tracking sheets.</p>
+          <div class="drawer-info">Telemetry shows standard loop configurations across major junctions.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="emergency" class="section-padding scroll-animate">
+    <div class="container">
+      <div class="section-header">
+        <h2>Emergency Action Desks</h2>
+        <p>Immediate communication loops linking directly to emergency command centers.</p>
+      </div>
+      <div class="grid-4 emergency-grid">
+        <div class="glass-card">
+          <h4>Police Dispatch</h4>
+          <span class="emergency-phone">112</span>
+          <p>Immediate structural security tracking response desks.</p>
+          <a href="tel:112" class="btn btn-danger emergency-action-btn">Trigger Emergency Link</a>
+        </div>
+        <div class="glass-card">
+          <h4>Ambulance Unit</h4>
+          <span class="emergency-phone">108</span>
+          <p>Trauma processing support routing nodes.</p>
+          <a href="tel:108" class="btn btn-danger emergency-action-btn">Trigger Emergency Link</a>
+        </div>
+        <div class="glass-card">
+          <h4>Fire Responders</h4>
+          <span class="emergency-phone">101</span>
+          <p>Hazard containment operations networks.</p>
+          <a href="tel:101" class="btn btn-danger emergency-action-btn">Trigger Emergency Link</a>
+        </div>
+        <div class="glass-card">
+          <h4>Disaster Management</h4>
+          <span class="emergency-phone">1077</span>
+          <p>Severe meteorological incident handling desks.</p>
+          <a href="tel:1077" class="btn btn-danger emergency-action-btn">Trigger Emergency Link</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tourism" class="section-padding grid-bg scroll-animate">
+    <div class="container">
+      <div class="section-header">
+        <h2>Explore Local Travel & Culture</h2>
+        <p>Discover historical landmark preservation arrays and green recreational parks across the capital.</p>
+      </div>
+      
+</div>
+      <div class="grid-3 search-target-grid">
+       
+        <div class="glass-card attraction-card-wrapper" data-search-name="cubbon park garden travel nature green">
+          <div class="attraction-image-container">
+            <img src="https://images.unsplash.com/photo-1605548230624-8d2d0419c517?auto=format&fit=crop&w=600&q=80" alt="Cubbon Park greenery">
+            <span class="attraction-badge">Ecological Park</span>
+          </div>
+          <div class="attraction-inner-body">
+            <h3>Cubbon Park Botanical Cover</h3>
+            <div class="attraction-rating"><i class="fas fa-star"></i> 4.7 <span>(14K Reviews)</span></div>
+            <p>Over 300 acres of protected natural green space, processing crucial air quality index values inside central districts.</p>
+            <button class="btn btn-primary btn-full flex-center toggle-gallery-trigger">View Architectural Gallery</button>
+          </div>
+        </div>
+
+        <div class="glass-card attraction-card-wrapper" data-search-name="vidhana soudha heritage government architecture assembly">
+          <div class="attraction-image-container">
+            <img src="https://images.unsplash.com/photo-1596176530529-78163a4f7af2?auto=format&fit=crop&w=600&q=80" alt="Vidhana Soudha assembly building structure">
+            <span class="attraction-badge">Heritage Site</span>
+          </div>
+          <div class="attraction-inner-body">
+            <h3>Vidhana Soudha Complex</h3>
+            <div class="attraction-rating"><i class="fas fa-star"></i> 4.9 <span>(22K Reviews)</span></div>
+            <p>The magnificent home of the State Legislature, showcasing exquisite Neo-Dravidian architecture lit elegantly during civic events.</p>
+            <button class="btn btn-primary btn-full flex-center toggle-gallery-trigger">View Architectural Gallery</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-overlay-panel" id="lightboxGallery">
+        <button class="close-gallery-btn" id="closeGallery"><i class="fas fa-times"></i></button>
+        <div class="gallery-slide-wrapper">
+          <img src="https://images.unsplash.com/photo-1596176530529-78163a4f7af2?auto=format&fit=crop&w=1200&q=80" id="lightboxActiveImage" alt="Active display graphic presentation">
+          <p id="lightboxCaption">Namma Bengaluru Infrastructure Presentation Architecture View</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="transport" class="section-padding scroll-animate">
+    <div class="container">
+      <div class="section-header">
+        <h2>Smart Transportation Telemetry</h2>
+        <p>Real-time structural monitoring arrays spanning internal Metro systems and local municipal bus links.</p>
+      </div>
+      <div class="transit-system-wrapper glass-card">
+        <div class="transit-tab-triggers">
+          <button class="transit-tab-btn active" data-target-tab="metroPanel">Namma Metro Network</button>
+          <button class="transit-tab-btn" data-target-tab="bmtcPanel">BMTC Fleet Logistics</button>
+        </div>
+        
+        <div class="transit-tab-content active" id="metroPanel">
+          <div class="metro-track-card line-purple">
+            <span class="line-badge shadow-purple">Purple Line</span>
+            <h3>Challaghatta to Whitefield Transit Corridor</h3>
+            <p>Automatic signaling systems are operating normally. Average scheduling headway interval: 4.5 minutes flat across peak hours.</p>
+          </div>
+          <div class="metro-track-card line-green">
+            <span class="line-badge shadow-green">Green Line</span>
+            <h3>Nagasandra to Silk Institute Grid Loop</h3>
+            <p>Elevated operations are tracking completely clean through standard commercial hub stations.</p>
+          </div>
+        </div>
+
+        <div class="transit-tab-content" id="bmtcPanel">
+          <div class="metro-track-card">
+            <h3>Vajra Volvo Airport Express Links</h3>
+            <p>Route KIA-9 keeping standard hourly schedules from major technology zones with electronic fare validation active.</p>
+          </div>
+          <div class="metro-track-card">
+            <h3>Outer Ring Road High-Frequency Loops</h3>
+            <p>Route 500-D maintaining standard service flow patterns despite minor peak traffic variations near active tech parks.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="weather" class="section-padding grid-bg scroll-animate">
+    <div class="container">
+      <div class="section-header">
+        <h2>Live Meteorological Telemetry</h2>
+        <p>Real-time atmospheric data points captured across the Bengaluru Urban sector.</p>
+      </div>
+      <div class="glass-card weather-dashboard-wrapper">
+        <div class="weather-primary-readout">
+          <i class="fas fa-cloud-sun weather-icon-animate"></i>
+          <div>
+            <div class="weather-degree">28°C</div>
+            <p class="weather-condition-label">Partly Cloudy Condition Metrics</p>
+          </div>
+        </div>
+        <div class="weather-metrics-subgrid">
+          <div class="weather-subitem">
+            <i class="fas fa-droplet text-blue"></i>
+            <div><strong>64%</strong></div>
+            <span>Humidity Index</span>
+          </div>
+          <div class="weather-subitem">
+            <i class="fas fa-wind text-muted"></i>
+            <div><strong>14 km/h</strong></div>
+            <span>Wind Velocity</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="events" class="section-padding scroll-animate">
+    <div class="container">
+      <div class="section-header">
+        <h2>Upcoming Cultural & Civic Events</h2>
+        <p>Live countdown metrics tracked across urban cultural arrangements and public structural forums.</p>
+      </div>
+      <div class="grid-3">
+        
+        <div class="glass-card event-card-frame">
+          <div class="event-time-header"><i class="far fa-calendar-alt"></i> August 15, 2026</div>
+          <h3>Bengaluru Heritage Festival</h3>
+          <p>Celebrating local history, fine art exhibitions, and traditional culinary craftsmanship at the central palace exhibition spaces.</p>
+          <div class="countdown-timer-wrapper" data-target-date="2026-08-15T09:00:00">
+            <div class="timer-unit"><span class="days-val">00</span><small>Days</small></div>
+            <div class="timer-unit"><span class="hours-val">00</span><small>Hours</small></div>
+            <div class="timer-unit"><span class="mins-val">00</span><small>Mins</small></div>
+          </div>
+        </div>
+
+        <div class="glass-card event-card-frame">
+          <div class="event-time-header"><i class="far fa-calendar-alt"></i> October 02, 2026</div>
+          <h3>Urban Sustainability Summit</h3>
+          <p>Local government agencies and environmental engineers gather to coordinate clean water distribution networks.</p>
+          <div class="countdown-timer-wrapper" data-target-date="2026-10-02T10:00:00">
+            <div class="timer-unit"><span class="days-val">00</span><small>Days</small></div>
+            <div class="timer-unit"><span class="hours-val">00</span><small>Hours</small></div>
+            <div class="timer-unit"><span class="mins-val">00</span><small>Mins</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="section-padding grid-bg scroll-animate">
+    <div class="container">
+      <div class="section-header">
+        <h2>City News & Announcements</h2>
+        <p>Latest verified statements issued by city management frameworks.</p>
+      </div>
+      <div class="grid-3">
+        <div class="glass-card news-post-wrapper">
+          <span class="news-tag info-alert">Road Closure</span>
+          <h4>MG Road Maintenance Layouts</h4>
+          <p>Diverting traffic flows to alternative pathways from 10 PM until 5 AM to facilitate overhead rail check loops safely.</p>
+        </div>
+        <div class="glass-card news-post-wrapper">
+          <span class="news-tag water-alert">Supply Update</span>
+          <h4>BWSSB Periodic Flushing Operations</h4>
+          <p>Water distribution pressure adjustments scheduled for northern sectors this coming weekend. Citizens are advised to plan accordingly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="feedback" class="section-padding scroll-animate">
+    <div class="container" style="max-width: 600px;">
+      <div class="section-header">
+        <h2>Citizen Feedback Center</h2>
+        <p>File checked validation logs straight into target tracking systems.</p>
+      </div>
+     
+      <form class="glass-card structural-form" id="citizenFeedbackForm" novalidate>
+        <div class="form-group-block">
+          <label for="inputName">Full Name</label>
+          <input type="text" id="inputName" placeholder="Enter full name">
+          <div class="error-validation-label" id="errName">Name parameters must contain greater than 2 characters.</div>
+        </div>
+        <div class="form-group-block">
+          <label for="inputEmail">Email ID</label>
+          <input type="email" id="inputEmail" placeholder="name@domain.com">
+          <div class="error-validation-label" id="errEmail">Please supply an authentic data format email address.</div>
+        </div>
+        <div class="form-group-block">
+          <label for="selectCategory">Feedback Category</label>
+          <select id="selectCategory">
+            <option value="utility">Municipal Utility Failure</option>
+            <option value="transit">Public Transport Grievances</option>
+            <option value="roads">Road Infrastructure Repair</option>
+          </select>
+        </div>
+        <div class="form-group-block">
+          <label for="inputMessage">Message Content</label>
+          <textarea id="inputMessage" rows="5" placeholder="Outline structural concern clearly..."></textarea>
+          <div class="error-validation-label" id="errMessage">Message data strings cannot be left unpopulated.</div>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full" style="margin-top: 12px;">Submit Feedback Record</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="section-padding grid-bg scroll-animate">
+    <div class="container" style="max-width: 800px;">
+      <div class="section-header">
+        <h2>Frequently Asked Inquiries (FAQs)</h2>
+      </div>
+      
+      <div class="glass-card accordion-container-frame">
+        <div class="accordion-item-node">
+          <button class="accordion-action-header">How do I verify the tracking speed of local transit vectors? <i class="fas fa-chevron-down"></i></button>
+          <div class="accordion-collapsible-content"><p>Citizens can query active tracking panels under the Smart Transportation segment, which interfaces directly with intermodal GPS modules.</p></div>
+        </div>
+        <div class="accordion-item-node">
+          <button class="accordion-action-header">Where can I log power grid infrastructure failures? <i class="fas fa-chevron-down"></i></button>
+          <div class="accordion-collapsible-content"><p>Open the City Services section, locate the BESCOM entry panel, or file a detailed ticket using the Citizen Feedback center form.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding scroll-animate">
+    <div class="container">
+      <div class="section-header">
+        <h2>Contact Municipal Command</h2>
+      </div>
+      <div class="grid-2">
+        <div class="glass-card direct-contact-panel">
+          <h3>Central Command Headquarters</h3>
+          <p><i class="fas fa-map-marker-alt"></i> Governance Plaza, Raj Bhavan Road, Bengaluru, KA 560001</p>
+          <p><i class="fas fa-phone"></i> +91 80 2220 0000</p>
+          <p><i class="fas fa-envelope"></i> contact@smartcity.bengaluru.gov.in</p>
+          <p><i class="far fa-clock"></i> Office Hours: Mon - Sat | 09:00 AM - 05:30 PM</p>
+          <div class="social-icon-row" style="margin-top: 24px; display:flex; gap:16px; font-size:1.5rem;">
+            <a href="#" aria-label="Twitter Connection Link"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Facebook Connection Link"><i class="fab fa-facebook"></i></a>
+            <a href="#" aria-label="LinkedIn Connection Link"><i class="fab fa-linkedin"></i></a>
+          </div>
+        </div>
+      
+        <div class="glass-card mapping-placeholder-box" style="overflow:hidden; height:100%; min-height:280px; position:relative;">
+          <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=600&q=80" alt="Demo city structural graphic mesh chart" style="width:100%; height:100%; object-fit:cover; opacity:0.8;">
+          <div style="position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); background:rgba(0,0,0,0.7); color:white; padding:12px 24px; border-radius:8px; font-weight:700;">Interactive Map Engine Active</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-base-layout">
+      <div style="text-align: center; font-size: 0.9rem; opacity: 0.7;">
+        <p>&copy; 2026 Bengaluru Smart City Portal. Engineered for Frontend Web Development Competition Review Protocols. Open-source under MIT guidelines.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTopControlBtn" aria-label="Scroll back to top of portal dashboard"><i class="fas fa-arrow-up"></i></button>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bengaluru Smart City Portal - Project Documentation</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#eef4fb;
+color:#222;
+line-height:1.8;
+}
+
+header{
+background:linear-gradient(135deg,#1565c0,#26a69a);
+color:white;
+padding:50px 20px;
+text-align:center;
+}
+
+header h1{
+font-size:42px;
+margin-bottom:10px;
+}
+
+header p{
+font-size:18px;
+opacity:.95;
+}
+
+nav{
+background:#0d47a1;
+padding:15px;
+text-align:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:15px;
+font-weight:600;
+transition:.3s;
+}
+
+nav a:hover{
+color:#ffd54f;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:40px auto;
+}
+
+.card{
+background:white;
+padding:30px;
+margin-bottom:30px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,.12);
+}
+
+.card h2{
+color:#1565c0;
+margin-bottom:15px;
+border-left:6px solid #26a69a;
+padding-left:10px;
+}
+
+.card h3{
+margin-top:20px;
+color:#333;
+}
+
+.card ul{
+margin-left:25px;
+margin-top:10px;
+}
+
+.card li{
+margin:8px 0;
+}
+
+.highlight{
+color:#1565c0;
+font-weight:bold;
+}
+
+.info-table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+.info-table th,
+.info-table td{
+border:1px solid #ddd;
+padding:12px;
+text-align:left;
+}
+
+.info-table th{
+background:#1565c0;
+color:white;
+}
+
+.badge{
+display:inline-block;
+padding:8px 16px;
+background:#26a69a;
+color:white;
+border-radius:25px;
+margin:5px;
+font-size:14px;
+}
+
+footer{
+background:#0d47a1;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1><i class="fa-solid fa-city"></i>Bengaluru Smart City Portal</h1>
+
+<p>Building Smarter, Safer & Sustainable Cities</p>
+
+</header>
+
+<nav>
+
+<a href="index.html">Home</a>
+
+<a href="#overview">Overview</a>
+
+<a href="#description">Description</a>
+
+<a href="#technology">Technology</a>
+
+<a href="#team">Team</a>
+
+<a href="#documentation">Documentation</a>
+
+</nav>
+
+<div class="container">
+
+<!-- Project Overview -->
+
+<section class="card" id="overview">
+
+<h2>1. Project Overview</h2>
+
+<table class="info-table">
+
+<tr>
+<th>Project Title</th>
+<td>Bengaluru Smart City Portal – Building Smarter, Safer & Sustainable Cities</td>
+</tr>
+
+<tr>
+<th>Website Category</th>
+<td>Bengaluru Smart City Portal</td>
+</tr>
+
+<tr>
+<th>Problem Statement</th>
+<td>
+Citizens often need to visit multiple websites to access city-related services like transport information, emergency contacts, tourism, weather updates, public notices, and municipal services. This process is time-consuming and confusing.
+</td>
+</tr>
+
+<tr>
+<th>Why this Project?</th>
+<td>
+This project was chosen because Smart City solutions are becoming increasingly important in modern urban life. A unified web portal helps citizens access important information through a single responsive website while demonstrating advanced frontend web development skills.
+</td>
+</tr>
+
+</table>
+
+</section>
+
+<!-- Project Description -->
+
+<section class="card" id="description">
+
+<h2>2. Project Description</h2>
+
+<p>
+
+<b>Bengaluru Smart City Portal</b> is a modern responsive web portal developed for the Frontend Web Development Competition. The website is designed to provide a centralized platform where citizens, tourists, students, government officials, and businesses can quickly access important city information.
+
+The portal includes smart transportation services, emergency contact information, weather updates, tourist attractions, municipal services, city events, news, citizen feedback, and interactive search functionality. The project focuses on providing an attractive user interface with glassmorphism effects, smooth animations, responsive layouts, and interactive JavaScript features.
+
+The website has been built using HTML5, CSS3, and JavaScript following modern frontend development practices. It demonstrates responsive design, DOM manipulation, animations, event handling, theme switching, and user-friendly navigation.
+
+Future improvements include integrating real-time APIs for weather, maps, traffic monitoring, complaint tracking, online bill payment, AI chatbot assistance, and live emergency support systems to transform the portal into a complete Smart City digital platform.
+
+</p>
+
+<div style="margin-top:20px;">
+
+<span class="badge">Responsive Design</span>
+
+<span class="badge">Modern UI</span>
+
+<span class="badge">Interactive JavaScript</span>
+
+<span class="badge">Glassmorphism</span>
+
+<span class="badge">Dark Mode</span>
+
+<span class="badge">Search Feature</span>
+
+<span class="badge">Animations</span>
+
+</div>
+
+</section>
+
+<section class="card" id="technology">
+
+<h2>3. Technology Stack</h2>
+
+<p>
+The Bengaluru Smart City Portal has been developed using modern frontend web technologies to ensure responsiveness, performance, and an attractive user experience.
+</p>
+
+<table class="info-table">
+
+<tr>
+<th>Technology</th>
+<th>Purpose</th>
+</tr>
+
+<tr>
+<td>HTML5</td>
+<td>Structure and content of the website</td>
+</tr>
+
+<tr>
+<td>CSS3</td>
+<td>Styling, animations, responsiveness and Glassmorphism UI</td>
+</tr>
+
+<tr>
+<td>JavaScript</td>
+<td>Interactive features, DOM manipulation, search, counters and theme switching</td>
+</tr>
+
+<tr>
+<td>Google Fonts</td>
+<td>Professional typography using Poppins font</td>
+</tr>
+
+<tr>
+<td>Font Awesome</td>
+<td>Modern icons throughout the website</td>
+</tr>
+
+<tr>
+<td>Online Images</td>
+<td>City landmarks, tourism, transportation and services (demo images)</td>
+</tr>
+
+</table>
+
+<h3 style="margin-top:25px;">External Resources Used</h3>
+
+<ul>
+
+<li>Google Fonts (Poppins)</li>
+
+<li>Font Awesome Icons</li>
+
+<li>Online royalty-free city images</li>
+
+<li>CSS Gradients</li>
+
+<li>Responsive Design Techniques</li>
+
+</ul>
+
+</section>
+
+<section class="card" id="team">
+
+<h2>4. Team Information</h2>
+
+<table class="info-table">
+
+<tr>
+<th>Field</th>
+<th>Details</th>
+</tr>
+
+<tr>
+<td>Name</td>
+<td>Priyanka M</td>
+</tr>
+
+<tr>
+<td>Roll Number</td>
+<td>1SP23IS039</td>
+</tr>
+
+<tr>
+<td>Department</td>
+<td>Information Science and Engineering (ISE)</td>
+</tr>
+
+<tr>
+<td>Year</td>
+<td>4th Year</td>
+</tr>
+
+<tr>
+<td>College</td>
+<td>SEA(South East Asian College) of Engineering and Technology</td>
+</tr>
+
+<tr>
+<td>Email</td>
+<td>priyankamanjunatha10@gmail.com</td>
+</tr>
+
+</table>
+
+</section>
+
+<section class="card">
+
+<h2>5. Team Contribution</h2>
+
+<p>
+This project was completed independently by a single participant.
+All planning, designing, coding, testing and documentation were carried out by the same student.
+</p>
+
+<table class="info-table">
+
+<tr>
+
+<th>Team Member</th>
+
+<th>Contribution</th>
+
+</tr>
+
+<tr>
+
+<td>Priyanka M</td>
+
+<td>
+Project Planning, UI/UX Design, HTML Structure, CSS Styling,
+JavaScript Functionality, Responsive Design, Testing,
+Documentation, GitHub Repository and Deployment.
+</td>
+
+</tr>
+
+</table>
+
+</section>
+
+<section class="card">
+
+<h2>6. Challenges Faced</h2>
+
+<ul>
+
+<li>
+Creating a responsive layout that works smoothly on desktop, tablet and mobile devices.
+</li>
+
+<li>
+Designing a professional Smart City interface with modern UI elements and animations.
+</li>
+
+<li>
+Implementing JavaScript features such as search functionality, animated counters, dark/light mode and interactive cards.
+</li>
+
+<li>
+Managing multiple sections while keeping the website clean, organized and easy to navigate.
+</li>
+
+<li>
+Testing the website across different screen sizes and fixing layout issues.
+</li>
+
+</ul>
+
+<h3>How the Challenges Were Solved</h3>
+
+<p>
+
+The challenges were solved through continuous testing, debugging, improving CSS layouts, optimizing JavaScript functions, and following responsive web design principles.
+
+</p>
+
+<h3>Lessons Learned</h3>
+
+<ul>
+
+<li>Importance of responsive web development.</li>
+
+<li>Writing clean and maintainable code.</li>
+
+<li>Improving UI/UX design principles.</li>
+
+<li>Better debugging and testing techniques.</li>
+
+</ul>
+
+</section>
+
+<section class="card">
+
+<h2>7. Learning Outcomes</h2>
+
+<p>
+During the development of this project, several frontend development concepts and practical skills were learned and improved.
+</p>
+
+<div style="margin-top:20px;">
+
+<span class="badge">Responsive Design</span>
+
+<span class="badge">HTML5</span>
+
+<span class="badge">CSS3</span>
+
+<span class="badge">JavaScript</span>
+
+<span class="badge">DOM Manipulation</span>
+
+<span class="badge">Event Handling</span>
+
+<span class="badge">Form Validation</span>
+
+<span class="badge">Dark / Light Mode</span>
+
+<span class="badge">Animations</span>
+
+<span class="badge">Local Storage</span>
+
+<span class="badge">Git & GitHub</span>
+
+<span class="badge">Vercel Deployment</span>
+
+<span class="badge">Modern UI Design</span>
+
+<span class="badge">Frontend Project Development</span>
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>8. Feedback on the Frontend Web Development Training</h2>
+
+<p>
+The Frontend Web Development Training provided an excellent opportunity to learn modern web technologies through practical implementation. The training covered HTML5, CSS3, and JavaScript concepts in a structured and easy-to-understand manner. I especially enjoyed learning responsive web design, creating interactive user interfaces, animations, DOM manipulation, and modern UI/UX principles. Developing this SmartCity Connect project helped me improve my problem-solving skills and gain confidence in building complete frontend applications. I also learned the importance of clean code, responsive layouts, GitHub project management, and website deployment using Vercel. Overall, the training was highly informative and valuable. As a suggestion, including more real-world project examples and API integration sessions would make the learning experience even better. This training has significantly enhanced my frontend development skills.
+</p>
+
+</section>
+
+<section class="card">
+
+<h2>9. Project Screenshots</h2>
+
+<p>
+Add screenshots of your completed project before submission.
+</p>
+
+<table class="info-table">
+
+<tr>
+<th>Screenshot</th>
+<th>Description</th>
+</tr>
+
+<tr>
+<td>Home Page</td>
+<td>Insert screenshot of the homepage.</td>
+</tr>
+
+<tr>
+<td>Services Page</td>
+<td>Insert screenshot showing City Services.</td>
+</tr>
+
+<tr>
+<td>Tourism / Transport</td>
+<td>Insert screenshot of Tourism or Transport section.</td>
+</tr>
+
+<tr>
+<td>Documentation Page</td>
+<td>Insert screenshot of this documentation page.</td>
+</tr>
+
+<tr>
+<td>Mobile View (Optional)</td>
+<td>Insert screenshot of responsive mobile layout.</td>
+</tr>
+
+</table>
+
+</section>
+
+<section class="card">
+
+<h2>10. GitHub Repository & Deployment</h2>
+
+<table class="info-table">
+
+<tr>
+<th>Repository</th>
+<td>
+<a href="https://github.com/yourusername/SmartCityConnect" target="_blank">
+https://github.com/yourusername/SmartCityConnect
+</a>
+</td>
+</tr>
+
+<tr>
+<th>Vercel Live Website</th>
+<td>
+<a href="https://bengaluru-smart-city-portal.vercel.app/" target="_blank">
+https://yourproject.vercel.app
+</a>
+</td>
+</tr>
+
+</table>
+
+<p style="margin-top:20px;">
+<strong>Note:</strong> Replace the above links with your actual GitHub Repository and Vercel Deployment links after publishing your project.
+</p>
+
+</section>
+
+<section class="card">
+
+<h2>Project Highlights</h2>
+
+<ul>
+
+<li>Modern Responsive UI Design</li>
+
+<li>Glassmorphism Interface</li>
+
+<li>Dark / Light Theme</li>
+
+<li>Animated Statistics Counter</li>
+
+<li>Sticky Navigation Bar</li>
+
+<li>Search Functionality</li>
+
+<li>Emergency Services Section</li>
+
+<li>Tourism & Transportation Information</li>
+
+<li>Weather & Events Modules</li>
+
+<li>Interactive Service Cards</li>
+
+<li>Citizen Feedback Form</li>
+
+<li>JavaScript DOM Manipulation</li>
+
+<li>Smooth Scrolling Animations</li>
+
+<li>Loading Screen</li>
+
+<li>Professional Documentation</li>
+
+</ul>
+
+</section>
+
+</div>
+
+<footer>
+
+<h3>Bengaluru Smart City Portal – Building Smarter, Safer & Sustainable Cities</h3>
+
+<p><strong>Developed By:</strong> Priyanka M</p>
+
+<p>USN: 1SP23IS039</p>
+
+<p>Department of Information Science & Engineering (ISE)</p>
+
+<p>South East Asian College of Engineering and Technology</p>
+
+<p style="margin-top:15px;">
+© 2026 Bengaluru Smart City Portal. All Rights Reserved.
+</p>
+
+</footer>
+
+</body>
+</html>
